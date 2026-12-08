@@ -1,0 +1,65 @@
+{
+  "case_directory": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg",
+  "classification": "synthetic instrument-like RFS-DSS noise",
+  "files": {
+    "observations.npz": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/observations.npz",
+      "sha256": "5d568731fbdd1b678625ace742496290a3fd35c2565e0a11fdc4147727cd60eb"
+    },
+    "prediction_final.npz": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/prediction_final.npz",
+      "sha256": "9998f19ee3e5dbdd95000e81bd53535fb677f8823b4bb1de84f41749fbe9b389"
+    },
+    "config.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/config.json",
+      "sha256": "c1729b83a8a29eec48809a3856e32d51fe10574f2df5f610d47305fbe59629c7"
+    },
+    "result.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/result.json",
+      "sha256": "fceb1bc91ebb554459052d2a01fb75c549d8ae542ee6713093f4b0b493edf009"
+    },
+    "COMPLETE": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/COMPLETE",
+      "sha256": "7826cccdf009d251c43a742fee71f42c5083fbf450a3a50fcdce804a3899fee9"
+    },
+    "noise_sources.md": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/noise_sources.md",
+      "sha256": "a66ebc195bf8c72a4f7bacce4fe5b6932ff85b57f90459e55a19300af07225ab"
+    },
+    "noise_parameters.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/noise_parameters.json",
+      "sha256": "fb28809ee63fdfdd88b70bbcb87dc679a7d7962d08d3911966633b5ec011dfcf"
+    },
+    "clean_d0.npz": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/clean_d0.npz",
+      "sha256": "29ffe59a3d882c51cec1c02eb1c3ab8a7f866bdb1b584fcedb352d5105baac21"
+    },
+    "noise_components.npz": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/noise_components.npz",
+      "sha256": "7b8197bbec6fc4a58e0f4772d56e6fc6e11cebc757a81936190bbb2444c29dbe"
+    },
+    "metrics.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/metrics.json",
+      "sha256": "e8347349da47fe27fd981a9782889b37b32cce178fc7e455fb01ead9f92a3197"
+    },
+    "spike_spatial_audit.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/spike_spatial_audit.json",
+      "sha256": "d0e41d19b1a7adf6df2e6791535b1ccdabd00f7fa40d45688be0a0692baabb1a"
+    },
+    "execution_settings.json": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/execution_settings.json",
+      "sha256": "19d695c45d3864d5ca2f9fc886276a6221ddfded926694799e76164bdaebb49a"
+    },
+    "forward.i": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/evaluations/61529bc717788f2f5992/forward.i",
+      "sha256": "a33747830c70ea84d54b27800bd2bdca00507ab7b8c1f5b490f83d89f640c7c4"
+    },
+    "forward.log": {
+      "path": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/evaluations/61529bc717788f2f5992/forward.log",
+      "sha256": "5fd94e6e875b64788293ae50fbccbec1029a9967e308944d1c9d19329827b556"
+    }
+  },
+  "strain_arrays": "observations.npz, prediction_final.npz, clean_d0.npz: time[s], y[m], strain[dimensionless] with axes (time,y). Multiply strain by 1e6 for microstrain.",
+  "components": "noise_components.npz: noise, white, drift, common (broadcast along y), spikes, spike_mask, spike_probability, floor_c, time, y.",
+  "statistics": "metrics.json; all 500 channels and 129 times strictly greater than zero, equal sample weight; regional spikes from latent Bernoulli mask."
+}

@@ -1,0 +1,12 @@
+{
+  "method": "Same MOOSE binary, input file, native output, finite differences and L-BFGS-B options. New solves use one MPI rank and one thread to avoid MPI oversubscription while sharing the host.",
+  "full_initial_profile_comparison": {
+    "ranks": 1,
+    "baseline_ranks": 10,
+    "rms_strain": 1.3739261706975762e-19,
+    "max_abs_strain": 1.0028870095490916e-18,
+    "passed": true
+  },
+  "cached_initial_stencils": "Input-exact 10-rank physical predictions with local recomputation of noisy objectives.",
+  "retained_partial_trial": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/mpi_parity/ten_rank_attempt"
+}

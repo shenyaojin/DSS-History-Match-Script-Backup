@@ -1,0 +1,94 @@
+{
+  "archived": {
+    "all": {
+      "n": 64500,
+      "mean_p": 0.012093023255813953,
+      "spikes": 809,
+      "rate": 0.012542635658914728,
+      "noise_rms_microstrain": 3.509354858891744
+    },
+    "central_abs_y_le_5": {
+      "n": 12900,
+      "mean_p": 0.0023887767830819023,
+      "spikes": 34,
+      "rate": 0.002635658914728682,
+      "noise_rms_microstrain": 2.456272341767076
+    },
+    "outer_abs_y_ge_15": {
+      "n": 25800,
+      "mean_p": 0.020990382526411173,
+      "spikes": 561,
+      "rate": 0.021744186046511627,
+      "noise_rms_microstrain": 4.244814662665476
+    }
+  },
+  "change_drive_only": {
+    "all": {
+      "n": 64500,
+      "mean_p": 0.012093023255813951,
+      "spikes": 809,
+      "rate": 0.012542635658914728,
+      "noise_rms_microstrain": 3.451969903939617
+    },
+    "central_abs_y_le_5": {
+      "n": 12900,
+      "mean_p": 0.018980479928499487,
+      "spikes": 253,
+      "rate": 0.019612403100775194,
+      "noise_rms_microstrain": 3.8003982201567164
+    },
+    "outer_abs_y_ge_15": {
+      "n": 25800,
+      "mean_p": 0.009057286272812388,
+      "spikes": 257,
+      "rate": 0.009961240310077519,
+      "noise_rms_microstrain": 3.3836927013414964
+    }
+  },
+  "remove_spatial_weight_only": {
+    "all": {
+      "n": 64500,
+      "mean_p": 0.012093023255813956,
+      "spikes": 804,
+      "rate": 0.012465116279069767,
+      "noise_rms_microstrain": 3.4675973483852878
+    },
+    "central_abs_y_le_5": {
+      "n": 12900,
+      "mean_p": 0.004622401622939239,
+      "spikes": 71,
+      "rate": 0.005503875968992248,
+      "noise_rms_microstrain": 2.6808303265137563
+    },
+    "outer_abs_y_ge_15": {
+      "n": 25800,
+      "mean_p": 0.017069464206538192,
+      "spikes": 457,
+      "rate": 0.017713178294573643,
+      "noise_rms_microstrain": 3.9341961716468337
+    }
+  },
+  "current": {
+    "all": {
+      "n": 64500,
+      "mean_p": 0.012093023255813951,
+      "spikes": 827,
+      "rate": 0.01282170542635659,
+      "noise_rms_microstrain": 3.4530234137910147
+    },
+    "central_abs_y_le_5": {
+      "n": 12900,
+      "mean_p": 0.02579197292409289,
+      "spikes": 352,
+      "rate": 0.027286821705426356,
+      "noise_rms_microstrain": 4.228046568101579
+    },
+    "outer_abs_y_ge_15": {
+      "n": 25800,
+      "mean_p": 0.005103795932590904,
+      "spikes": 156,
+      "rate": 0.0060465116279069765,
+      "noise_rms_microstrain": 3.06495825990537
+    }
+  }
+}

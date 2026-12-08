@@ -1,0 +1,74 @@
+{
+  "fit_samples": 64500,
+  "time_count": 129,
+  "weighting": "equal native channel-time pairs, time>0",
+  "reference_microstrain": 13.5893426934,
+  "nominal_floor_microstrain": 1.3589342693400002,
+  "noise_rms_microstrain": 3.4530234137910147,
+  "noise_rms_over_reference": 0.2540978980144537,
+  "prediction_minus_d0_rms_microstrain": 0.21780014915254886,
+  "prediction_minus_observation_rms_microstrain": 3.4460738930921355,
+  "Kxx_m2": [
+    1.115782672111495e-18,
+    4.346912145675559e-15,
+    1.0844293026123658e-18
+  ],
+  "regions": {
+    "all": {
+      "current": {
+        "channels": 500,
+        "samples": 64500,
+        "noise_rms_microstrain": 3.4530234137910147,
+        "spike_count": 827,
+        "spike_rate": 0.01282170542635659,
+        "mean_probability": 0.012093023255813951
+      },
+      "archived": {
+        "channels": 500,
+        "samples": 64500,
+        "noise_rms_microstrain": 3.5093548588916295,
+        "spike_count": 809,
+        "spike_rate": 0.012542635658914728,
+        "mean_probability": 0.012093023255813956
+      }
+    },
+    "central": {
+      "current": {
+        "channels": 100,
+        "samples": 12900,
+        "noise_rms_microstrain": 4.228046568101579,
+        "spike_count": 352,
+        "spike_rate": 0.027286821705426356,
+        "mean_probability": 0.02579197292409289
+      },
+      "archived": {
+        "channels": 100,
+        "samples": 12900,
+        "noise_rms_microstrain": 2.4562723417670758,
+        "spike_count": 34,
+        "spike_rate": 0.002635658914728682,
+        "mean_probability": 0.0023887767830819027
+      }
+    },
+    "outer": {
+      "current": {
+        "channels": 200,
+        "samples": 25800,
+        "noise_rms_microstrain": 3.06495825990537,
+        "spike_count": 156,
+        "spike_rate": 0.0060465116279069765,
+        "mean_probability": 0.005103795932590904
+      },
+      "archived": {
+        "channels": 200,
+        "samples": 25800,
+        "noise_rms_microstrain": 4.244814662665288,
+        "spike_count": 561,
+        "spike_rate": 0.021744186046511627,
+        "mean_probability": 0.020990382526411177
+      }
+    }
+  },
+  "old_noise_replay_max_abs_error_strain": 5.202137548857011e-17,
+  "audit": "Final input, full native raw MOOSE output, convergence, scalar objective, coordinates, noise sum and old noise replay verified."
+}

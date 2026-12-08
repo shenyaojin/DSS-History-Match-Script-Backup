@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-03T00:00:03.015661+00:00",
+  "guard_pid": 2268103,
+  "controller_pid": 2268102,
+  "controller_alive": true,
+  "total_cpu_percent": 86.4,
+  "cpu_limit_basis": "physical-core CPU time equivalents",
+  "logical_cpu_percent": 43.2,
+  "experiment_cpu_percent": 0.0,
+  "external_cpu_percent": 86.4,
+  "available_memory_gib": 63.17,
+  "memory_used_percent": 31.7,
+  "swap_used_gib": 2.07,
+  "disk_free_gib": 13720.5,
+  "load_average": [
+    32.1,
+    31.82,
+    28.64
+  ],
+  "controlled_process_count": 1,
+  "paused_process_count": 1,
+  "selected_cpu_ids": [
+    7
+  ],
+  "physical_core_ceiling": 1,
+  "shared": true,
+  "target_percent": 88,
+  "hard_limit_percent": 90,
+  "cores": 1,
+  "pause": true,
+  "reason": "external_load_leaves_no_cpu_budget",
+  "memory_hold": false
+}

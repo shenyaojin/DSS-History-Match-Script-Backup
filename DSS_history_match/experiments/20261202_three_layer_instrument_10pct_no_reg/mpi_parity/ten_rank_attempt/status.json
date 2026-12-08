@@ -1,0 +1,11 @@
+{
+  "stage": "forward",
+  "utc": "2026-12-02T23:43:33.157470+00:00",
+  "theta": [
+    -17.879756542871068,
+    -15.732810755321543,
+    -17.888887489145677
+  ],
+  "accepted": 0,
+  "evaluation": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261202_three_layer_instrument_10pct_no_reg/evaluations/2975ba15d0ddca8a63cc"
+}

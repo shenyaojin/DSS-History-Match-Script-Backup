@@ -1,0 +1,7 @@
+{
+  "ranks": 1,
+  "baseline_ranks": 10,
+  "rms_strain": 1.3739261706975762e-19,
+  "max_abs_strain": 1.0028870095490916e-18,
+  "passed": true
+}
