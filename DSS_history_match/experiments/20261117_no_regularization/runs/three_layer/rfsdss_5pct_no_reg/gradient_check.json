@@ -1,0 +1,26 @@
+[
+  {
+    "parameter": 0,
+    "h": 0.02,
+    "half_h": 0.01,
+    "derivative_h": 0.9523028009056774,
+    "derivative_half_h": 0.9522308810842701,
+    "passed": true
+  },
+  {
+    "parameter": 1,
+    "h": 0.02,
+    "half_h": 0.01,
+    "derivative_h": -0.23134091094134263,
+    "derivative_half_h": -0.23132860695336738,
+    "passed": true
+  },
+  {
+    "parameter": 2,
+    "h": 0.02,
+    "half_h": 0.01,
+    "derivative_h": 0.9497011370503302,
+    "derivative_half_h": 0.9496291702899571,
+    "passed": true
+  }
+]

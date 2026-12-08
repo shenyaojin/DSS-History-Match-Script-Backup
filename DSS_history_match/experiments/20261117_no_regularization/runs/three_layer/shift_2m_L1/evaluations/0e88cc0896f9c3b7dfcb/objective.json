@@ -1,0 +1,12 @@
+{
+  "data": 1.0476643695513181e-07,
+  "reg": 6.879704765735933e-11,
+  "value": 0.10483523400278917,
+  "reg_gradient": [
+    1.9429156701121784e-05,
+    1.9997506550756478e-05,
+    -1.9438715565728605e-05
+  ],
+  "rms_microstrain": 1.802379451872224,
+  "folder": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261117_no_regularization/runs/three_layer/shift_2m_L1/evaluations/0e88cc0896f9c3b7dfcb"
+}

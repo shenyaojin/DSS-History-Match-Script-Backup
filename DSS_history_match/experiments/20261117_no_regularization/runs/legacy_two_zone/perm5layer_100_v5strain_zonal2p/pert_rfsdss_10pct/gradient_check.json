@@ -1,0 +1,18 @@
+[
+  {
+    "parameter": 0,
+    "h": 0.02,
+    "half_h": 0.01,
+    "derivative_h": -0.5153504256482674,
+    "derivative_half_h": -0.5153280246114654,
+    "passed": true
+  },
+  {
+    "parameter": 1,
+    "h": 0.02,
+    "half_h": 0.01,
+    "derivative_h": -0.48655013555486987,
+    "derivative_half_h": -0.4865695463172274,
+    "passed": true
+  }
+]

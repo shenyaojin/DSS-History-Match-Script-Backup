@@ -1,11 +1,10 @@
 {
-  "as_of_utc": "2026-11-23T23:11:02.685102+00:00",
+  "as_of_utc": "2026-12-07T20:06:18.566264+00:00",
   "counts": {
-    "forward": 1,
-    "complete": 5,
-    "prepared": 39
+    "prepared": 28,
+    "complete": 17
   },
-  "completed": 5,
+  "completed": 17,
   "staged_cases": 45,
   "not_all_staged_cases_are_scheduled": true,
   "scheduled_legacy": "Only the six proposal-source v5 cases; the v6 factorial grid is staged, not silently rerun",

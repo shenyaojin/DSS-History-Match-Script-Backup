@@ -1,0 +1,35 @@
+{
+  "stage": "complete",
+  "utc": "2026-11-28T10:54:53.267858+00:00",
+  "success": true,
+  "termination": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 12,
+  "n_function_evaluations": 14,
+  "theta_log10_Kxx": [
+    -18.025884544931326,
+    -14.499329317096993,
+    -18.023900043347215
+  ],
+  "Kxx_m2": [
+    9.421400265620191e-19,
+    3.1671649524079134e-15,
+    9.464549711439118e-19
+  ],
+  "data_objective": 8.464309687819145e-08,
+  "regularization": 0.0,
+  "scaled_objective": 0.08464309687819145,
+  "rms_microstrain": 1.6200593048594703,
+  "gradient_scaled": [
+    1.108778631559785e-05,
+    -3.4506630938875843e-06,
+    1.2868021107160205e-05
+  ],
+  "final_forward": "/rcp/rcp42/home/shenyaojin/Documents/bakken_mariner/scripts/DSS_history_match/experiments/20261117_no_regularization/runs/three_layer/rfsdss_5pct_no_reg/evaluations/5a80fa59db2ae93236d1",
+  "beta": 0.0,
+  "n_optimized": 3,
+  "bound_hits": [
+    false,
+    false,
+    false
+  ]
+}
